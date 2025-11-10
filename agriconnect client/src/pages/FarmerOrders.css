@@ -1,0 +1,96 @@
+.farmer-orders {
+  max-width: 1000px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.farmer-orders h2 {
+  color: #1a4d2e;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.orders-table th,
+.orders-table td {
+  text-align: center;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.orders-table th {
+  background: #1a4d2e;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+.accept-btn {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-right: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reject-btn {
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.accept-btn:hover {
+  background: #256628;
+}
+
+.reject-btn:hover {
+  background: #c62828;
+}
+
+.status {
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.status.pending {
+  background: #ffeb3b;
+  color: #555;
+}
+
+.status.accepted {
+  background: #c8e6c9;
+  color: #256628;
+}
+
+.status.rejected {
+  background: #ffcdd2;
+  color: #b71c1c;
+}
+
+.empty {
+  text-align: center;
+  color: #888;
+  font-size: 1rem;
+  margin-top: 15px;
+}

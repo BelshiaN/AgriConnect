@@ -1,0 +1,28 @@
+.buyer-dashboard {
+  padding: 40px;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #f9fff7, #e1f5e3);
+  min-height: 100vh;
+}
+
+.main-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  margin: auto;
+  max-width: 1200px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  text-align: center;
+  color: #2b7a2b;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 25px;
+}
